@@ -1,5 +1,3 @@
-package Programación.reto5_sistema_de_gestión_de_tareas;
-
 public class Tarea {
 
     final int    id;

@@ -1,5 +1,3 @@
-package Programación.reto5_sistema_de_gestión_de_tareas;
-
 import java.util.Scanner;
 
 public class main {
